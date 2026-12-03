@@ -31,6 +31,20 @@ Write MiniLang in the editor, then follow the same program from source text to o
 
 ## Selected projects
 
+### [Muntazir Motors](https://github.com/muntazirmehdibscsf24-beep/Car-Showroom-Project)
+
+**A full-stack Toyota showroom concept for Pakistan with interactive 3D and a rendered studio gallery.**
+
+<a href="https://github.com/muntazirmehdibscsf24-beep/Car-Showroom-Project">
+  <img src="https://raw.githubusercontent.com/muntazirmehdibscsf24-beep/Car-Showroom-Project/main/public/renders/corolla-2014/hero-preview.jpg" width="940" alt="Platinum Pearl Corolla reference in the Muntazir Motors studio" />
+</a>
+
+Explore five vehicles, compare variants, and try a simulated reservation or test-drive booking. The showroom pairs a browser-based Corolla configurator with Blender-rendered 4K stills and a cabin panorama.
+
+**Stack** · Next.js · TypeScript · Three.js · React Three Fiber · Prisma · SQLite
+
+[Explore the source](https://github.com/muntazirmehdibscsf24-beep/Car-Showroom-Project) · [See the studio gallery](https://github.com/muntazirmehdibscsf24-beep/Car-Showroom-Project#studio-gallery)
+
 ### [Royal Fitness Gym](https://github.com/muntazirmehdibscsf24-beep/Royal-Fitness-Website)
 
 A website for Royal Fitness Gym in Khairpur, Sindh, built with HTML, CSS, and JavaScript.
