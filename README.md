@@ -50,7 +50,7 @@ Explore five vehicles, compare variants, and try a simulated reservation or test
 A website for Royal Fitness Gym in Khairpur, Sindh, built with HTML, CSS, and JavaScript.
 
 <a href="https://royalfitness-iota.vercel.app/">
-  <img src="https://raw.githubusercontent.com/muntazirmehdibscsf24-beep/Royal-Fitness-Website/main/assets/hero_bg.png" width="280" alt="Royal Fitness Gym website hero artwork" />
+  <img src="https://raw.githubusercontent.com/muntazirmehdibscsf24-beep/Royal-Fitness-Website/main/assets/hero_bg.png" width="940" alt="Royal Fitness Gym website hero artwork" />
 </a>
 
 [View the live site](https://royalfitness-iota.vercel.app/)
